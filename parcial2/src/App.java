@@ -1,17 +1,24 @@
+import java.util.Scanner;
+
 public class App {
     public static void main(String[] args) throws Exception {
-        // Creamos la variable tiempo horas para pasar a segundos y viceversa
-        double horas = 2;
-        double Segundos = 30;
+        Scanner sc = new Scanner(System.in);
 
+        // Pedir datos al usuario
+        System.out.print("Ingrese la cantidad de horas: ");
+        double horas = sc.nextDouble();
 
-        // Convertimos horas a segundos
-        double resultadosegundos = horas * 3600;
-        double resultadohoras = Segundos / 3600;
+        System.out.print("Ingrese la cantidad de segundos: ");
+        double segundos = sc.nextDouble();
 
-        System.out.println(horas + " horas son " + resultadosegundos + " segundos.");
-        System.out.println(Segundos + " segundos son " + resultadohoras + " horas.");
-        
+        // Convertir horas a segundos y segundos a horas
+        double resultadoSegundos = horas * 3600;
+        double resultadoHoras = segundos / 3600;
 
+        // Mostrar resultados con máximo 2 decimales
+        System.out.printf("%.2f horas son %.2f segundos.%n", horas, resultadoSegundos);
+        System.out.printf("%.2f segundos son %.2f horas.%n", segundos, resultadoHoras);
+
+        sc.close(); 
     }
 }
