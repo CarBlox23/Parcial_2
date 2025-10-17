@@ -19,6 +19,7 @@ public class App {
         System.out.printf("%.2f horas son exactamente %.2f segundos.%n", horas, resultadoSegundos);
         System.out.printf("%.2f segundos son exactamente %.2f horas.%n", segundos, resultadoHoras);
 
+        
         sc.close(); 
     }
 }
