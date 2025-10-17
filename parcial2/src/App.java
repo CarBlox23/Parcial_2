@@ -16,8 +16,8 @@ public class App {
         double resultadoHoras = segundos / 3600;
 
         // Mostrar resultados con máximo 2 decimales
-        System.out.printf("%.2f horas son %.2f segundos.%n", horas, resultadoSegundos);
-        System.out.printf("%.2f segundos son %.2f horas.%n", segundos, resultadoHoras);
+        System.out.printf("%.2f horas son exactamente %.2f segundos.%n", horas, resultadoSegundos);
+        System.out.printf("%.2f segundos son exactamente %.2f horas.%n", segundos, resultadoHoras);
 
         sc.close(); 
     }
